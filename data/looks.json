@@ -1,0 +1,1000 @@
+{
+  "app": "Image",
+  "tagline": "Image is everything",
+  "week": {
+    "id": "2026-12-01",
+    "label": "December 1\u20137, 2026"
+  },
+  "agePolicy": "The planned audience is men and women ages 18 and up.",
+  "sampleNotice": "All looks in this scaffold are SAMPLE placeholders, inspired by current store trends but not copied from any ad. They are not brand endorsements or price quotes. Price tiers are labels only (low / mid / high), not actual prices. Photos are freely licensed from Unsplash for commercial use and are credited to the photographer.",
+  "cities": [
+    {
+      "id": "houston",
+      "name": "Houston"
+    },
+    {
+      "id": "austin",
+      "name": "Austin"
+    },
+    {
+      "id": "dallas",
+      "name": "Dallas"
+    },
+    {
+      "id": "san-antonio",
+      "name": "San Antonio"
+    }
+  ],
+  "audiences": [
+    {
+      "id": "all",
+      "name": "All"
+    },
+    {
+      "id": "men",
+      "name": "Men"
+    },
+    {
+      "id": "women",
+      "name": "Women"
+    }
+  ],
+  "categories": [
+    {
+      "id": "business",
+      "name": "Business"
+    },
+    {
+      "id": "western",
+      "name": "Western"
+    },
+    {
+      "id": "downtown",
+      "name": "Downtown"
+    },
+    {
+      "id": "casual",
+      "name": "Casual"
+    },
+    {
+      "id": "outdoor",
+      "name": "Outdoor"
+    },
+    {
+      "id": "streetwear",
+      "name": "Streetwear"
+    },
+    {
+      "id": "evening-out",
+      "name": "Evening Out"
+    },
+    {
+      "id": "texas-rodeo",
+      "name": "Texas Rodeo / Formal Western"
+    }
+  ],
+  "looks": [
+    {
+      "id": "aus-men-biz-01",
+      "week": "2026-12-01",
+      "city": "austin",
+      "category": "business",
+      "audience": "men",
+      "title": "Soft blazer, no tie",
+      "description": "The no-tie blazer look stores have been pushing this winter: a clean jacket over a simple tee. Keep the rest quiet so the tailoring does the work. SAMPLE content \u2014 a trend-inspired placeholder for layout, not a real store endorsement or price quote.",
+      "pieces": [
+        {
+          "item": "Unstructured or soft blazer",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Plain tee or fine knit",
+          "price_range": "Sample tier \u00b7 low\u2013mid"
+        },
+        {
+          "item": "Dark jean or tailored trouser",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Clean sneaker or loafer",
+          "price_range": "Sample tier \u00b7 mid"
+        }
+      ],
+      "where_to_buy": "Sample suggestion only: a local shop or a department-store floor. Not a real store recommendation.",
+      "image": "images/aus-men-biz-01.jpg",
+      "silhouette": "blazer",
+      "tags": [
+        "sample",
+        "austin",
+        "men",
+        "business"
+      ],
+      "sample": true,
+      "credit": {
+        "photographer": "Mohamad Khosravi",
+        "url": "https://unsplash.com/photos/man-in-gray-suit-jacket-and-black-pants-standing-beside-white-wall-YAWSHBdjdO0?utm_source=image&utm_medium=referral",
+        "source": "Unsplash"
+      }
+    },
+    {
+      "id": "aus-men-biz-02",
+      "week": "2026-12-01",
+      "city": "austin",
+      "category": "business",
+      "audience": "men",
+      "title": "Bold knit, desk to dinner",
+      "description": "Holiday lookbooks from J.Crew and Abercrombie are leaning on a strong sweater. A fine or mid-weight knit with a clean trouser works from the office into the evening. SAMPLE content \u2014 a trend-inspired placeholder for layout, not a real store endorsement or price quote.",
+      "pieces": [
+        {
+          "item": "Fine-gauge or mid-weight knit",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Dark tailored trouser",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Slim belt, optional",
+          "price_range": "Sample tier \u00b7 low"
+        },
+        {
+          "item": "Clean leather shoe or loafer",
+          "price_range": "Sample tier \u00b7 mid"
+        }
+      ],
+      "where_to_buy": "Sample suggestion only: a local shop or a department-store floor. Not a real store recommendation.",
+      "image": "images/aus-men-biz-02.jpg",
+      "silhouette": "sweater",
+      "tags": [
+        "sample",
+        "austin",
+        "men",
+        "business"
+      ],
+      "sample": true,
+      "credit": {
+        "photographer": "Mohamad Khosravi",
+        "url": "https://unsplash.com/photos/a-man-in-a-red-sweater-and-black-pants-N_dEi1iG69s?utm_source=image&utm_medium=referral",
+        "source": "Unsplash"
+      }
+    },
+    {
+      "id": "aus-men-wes-01",
+      "week": "2026-12-01",
+      "city": "austin",
+      "category": "western",
+      "audience": "men",
+      "title": "Dark denim jacket, not costume",
+      "description": "Everyday western in the city: a dark denim jacket, a simple knit, and a boot. Boot Barn and Tecovas keep pushing this 'one western piece, the rest quiet' formula. SAMPLE content \u2014 a trend-inspired placeholder for layout, not a real store endorsement or price quote.",
+      "pieces": [
+        {
+          "item": "Dark denim jacket",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Solid knit or western shirt",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Dark straight jean",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Leather boot or chelsea",
+          "price_range": "Sample tier \u00b7 mid\u2013high"
+        }
+      ],
+      "where_to_buy": "Sample suggestion only: a local western store or a well-stocked department store. Not a real store recommendation.",
+      "image": "images/aus-men-wes-01.jpg",
+      "silhouette": "hat-boot",
+      "tags": [
+        "sample",
+        "austin",
+        "men",
+        "western"
+      ],
+      "sample": true,
+      "credit": {
+        "photographer": "Raviraj Singh Tomar",
+        "url": "https://unsplash.com/photos/a-man-walking-down-a-sidewalk-in-front-of-a-store-IuMSyLBGRGE?utm_source=image&utm_medium=referral",
+        "source": "Unsplash"
+      }
+    },
+    {
+      "id": "aus-men-wes-02",
+      "week": "2026-12-01",
+      "city": "austin",
+      "category": "western",
+      "audience": "men",
+      "title": "Ranch-errand jacket",
+      "description": "A tan canvas or field jacket over a simple shirt and jean. Leave the loud patterns at home \u2014 this is errand western, not a costume. SAMPLE content \u2014 a trend-inspired placeholder for layout, not a real store endorsement or price quote.",
+      "pieces": [
+        {
+          "item": "Canvas or denim jacket",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Plain crew or henley",
+          "price_range": "Sample tier \u00b7 low"
+        },
+        {
+          "item": "Broken-in jean",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Work-style leather boot",
+          "price_range": "Sample tier \u00b7 mid"
+        }
+      ],
+      "where_to_buy": "Sample suggestion only: a local western store or a well-stocked department store. Not a real store recommendation.",
+      "image": "images/aus-men-wes-02.jpg",
+      "silhouette": "chore",
+      "tags": [
+        "sample",
+        "austin",
+        "men",
+        "western"
+      ],
+      "sample": true,
+      "credit": {
+        "photographer": "Mohamad Khosravi",
+        "url": "https://unsplash.com/photos/man-in-tan-jacket-and-jeans-d54wbtjedog?utm_source=image&utm_medium=referral",
+        "source": "Unsplash"
+      }
+    },
+    {
+      "id": "aus-men-dt-01",
+      "week": "2026-12-01",
+      "city": "austin",
+      "category": "downtown",
+      "audience": "men",
+      "title": "Gallery-night chore coat",
+      "description": "A cotton chore coat over a plain tee. Levi's and Uniqlo both treated the work jacket as a downtown staple this season. Keep colors in one family. SAMPLE content \u2014 a trend-inspired placeholder for layout, not a real store endorsement or price quote.",
+      "pieces": [
+        {
+          "item": "Cotton chore coat",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Plain tee, no logo",
+          "price_range": "Sample tier \u00b7 low"
+        },
+        {
+          "item": "Straight-leg jean",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Clean leather sneaker",
+          "price_range": "Sample tier \u00b7 mid"
+        }
+      ],
+      "where_to_buy": "Sample suggestion only: a local shop or a department-store floor. Not a real store recommendation.",
+      "image": "images/aus-men-dt-01.jpg",
+      "silhouette": "chore",
+      "tags": [
+        "sample",
+        "austin",
+        "men",
+        "downtown"
+      ],
+      "sample": true,
+      "credit": {
+        "photographer": "Filip Rankovic Grobgaard",
+        "url": "https://unsplash.com/photos/a-man-standing-in-front-of-a-brick-wall-hnKGJ4dXsYE?utm_source=image&utm_medium=referral",
+        "source": "Unsplash"
+      }
+    },
+    {
+      "id": "aus-men-dt-02",
+      "week": "2026-12-01",
+      "city": "austin",
+      "category": "downtown",
+      "audience": "men",
+      "title": "Camel coat, evening walk",
+      "description": "Zara, H&M, and COS leaned into chocolate and camel wool coats this winter. A long coat over dark layers is enough for a South Congress evening walk. SAMPLE content \u2014 a trend-inspired placeholder for layout, not a real store endorsement or price quote.",
+      "pieces": [
+        {
+          "item": "Camel or chocolate wool coat",
+          "price_range": "Sample tier \u00b7 mid\u2013high"
+        },
+        {
+          "item": "Dark knit or button-up",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Dark trouser or straight jean",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Leather boot or chelsea",
+          "price_range": "Sample tier \u00b7 mid"
+        }
+      ],
+      "where_to_buy": "Sample suggestion only: a local shop or a department-store floor. Not a real store recommendation.",
+      "image": "images/aus-men-dt-02.jpg",
+      "silhouette": "dinner-jacket",
+      "tags": [
+        "sample",
+        "austin",
+        "men",
+        "downtown"
+      ],
+      "sample": true,
+      "credit": {
+        "photographer": "Reza gholami",
+        "url": "https://unsplash.com/photos/a-man-standing-on-a-sidewalk-wearing-a-coat-and-scarf-yrrOXe5e8RQ?utm_source=image&utm_medium=referral",
+        "source": "Unsplash"
+      }
+    },
+    {
+      "id": "aus-men-cas-01",
+      "week": "2026-12-01",
+      "city": "austin",
+      "category": "casual",
+      "audience": "men",
+      "title": "Easy tee, good jean, clean sneaker",
+      "description": "The most reusable casual formula, and still what Levi's casual imagery comes back to. Fit matters more than logos \u2014 skip the giant marks. SAMPLE content \u2014 a trend-inspired placeholder for layout, not a real store endorsement or price quote.",
+      "pieces": [
+        {
+          "item": "Heavyweight plain tee",
+          "price_range": "Sample tier \u00b7 low"
+        },
+        {
+          "item": "Dark or mid-wash jean",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "White or gum-sole sneaker",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Simple canvas cap, optional",
+          "price_range": "Sample tier \u00b7 low"
+        }
+      ],
+      "where_to_buy": "Sample suggestion only: a local shop or a department-store floor. Not a real store recommendation.",
+      "image": "images/aus-men-cas-01.jpg",
+      "silhouette": "tee",
+      "tags": [
+        "sample",
+        "austin",
+        "men",
+        "casual"
+      ],
+      "sample": true,
+      "credit": {
+        "photographer": "J\u00f4natas Rodrigues",
+        "url": "https://unsplash.com/photos/a-young-man-in-sunglasses-and-a-white-t-shirt-smiles-8G2QQKMBoyg?utm_source=image&utm_medium=referral",
+        "source": "Unsplash"
+      }
+    },
+    {
+      "id": "aus-men-out-01",
+      "week": "2026-12-01",
+      "city": "austin",
+      "category": "outdoor",
+      "audience": "men",
+      "title": "Cool-morning vest layer",
+      "description": "A vest over a simple layer for cooler starts. Uniqlo's city-trek idea this season is outdoor pieces you can also wear around town. SAMPLE content \u2014 a trend-inspired placeholder for layout, not a real store endorsement or price quote.",
+      "pieces": [
+        {
+          "item": "Insulated or fleece vest",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Flannel or light fleece",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Durable pant",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Broken-in trail shoe or boot",
+          "price_range": "Sample tier \u00b7 mid"
+        }
+      ],
+      "where_to_buy": "Sample suggestion only: an outdoor or sporting-goods shop. Not a real store recommendation.",
+      "image": "images/aus-men-out-01.jpg",
+      "silhouette": "vest",
+      "tags": [
+        "sample",
+        "austin",
+        "men",
+        "outdoor"
+      ],
+      "sample": true,
+      "credit": {
+        "photographer": "Georgy Trofimov",
+        "url": "https://unsplash.com/photos/a-man-standing-in-the-snow-wearing-a-red-vest-tGeiStBdtok?utm_source=image&utm_medium=referral",
+        "source": "Unsplash"
+      }
+    },
+    {
+      "id": "aus-men-str-01",
+      "week": "2026-12-01",
+      "city": "austin",
+      "category": "streetwear",
+      "audience": "men",
+      "title": "Plain hoodie, sharp proportion",
+      "description": "A heavyweight hoodie with a straight jean and no giant logo. Streetwear in the current store ads is cleaner and looser, not louder. SAMPLE content \u2014 a trend-inspired placeholder for layout, not a real store endorsement or price quote.",
+      "pieces": [
+        {
+          "item": "Plain heavyweight hoodie",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Tapered sweatpant or straight jean",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Clean mid-profile sneaker",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Short sock, no loud branding",
+          "price_range": "Sample tier \u00b7 low"
+        }
+      ],
+      "where_to_buy": "Sample suggestion only: a local shop or a department-store floor. Not a real store recommendation.",
+      "image": "images/aus-men-str-01.jpg",
+      "silhouette": "hoodie",
+      "tags": [
+        "sample",
+        "austin",
+        "men",
+        "streetwear"
+      ],
+      "sample": true,
+      "credit": {
+        "photographer": "The Ian",
+        "url": "https://unsplash.com/photos/men-wearing-a-grey-hoodie-jacket-leaning-in-a-wall-during-daytime-ZCoqcrWp9GY?utm_source=image&utm_medium=referral",
+        "source": "Unsplash"
+      }
+    },
+    {
+      "id": "aus-men-eve-01",
+      "week": "2026-12-01",
+      "city": "austin",
+      "category": "evening-out",
+      "audience": "men",
+      "title": "Dinner jacket, open collar",
+      "description": "A dark jacket over an open-collar shirt. No tie needed unless the room asks for it \u2014 the same soft-formal note running through J.Crew and Nordstrom evening floors. SAMPLE content \u2014 a trend-inspired placeholder for layout, not a real store endorsement or price quote.",
+      "pieces": [
+        {
+          "item": "Dark unstructured jacket",
+          "price_range": "Sample tier \u00b7 mid\u2013high"
+        },
+        {
+          "item": "Open-collar shirt",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Dark trouser",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Leather oxford or loafer",
+          "price_range": "Sample tier \u00b7 mid"
+        }
+      ],
+      "where_to_buy": "Sample suggestion only: a local shop or a department-store floor. Not a real store recommendation.",
+      "image": "images/aus-men-eve-01.jpg",
+      "silhouette": "dinner-jacket",
+      "tags": [
+        "sample",
+        "austin",
+        "men",
+        "evening"
+      ],
+      "sample": true,
+      "credit": {
+        "photographer": "Mohamad Khosravi",
+        "url": "https://unsplash.com/photos/man-in-black-suit-jacket-and-black-dress-pants-YGJ9vfuwyUg?utm_source=image&utm_medium=referral",
+        "source": "Unsplash"
+      }
+    },
+    {
+      "id": "aus-men-rod-01",
+      "week": "2026-12-01",
+      "city": "austin",
+      "category": "texas-rodeo",
+      "audience": "men",
+      "title": "Western hat, pressed shirt, clean jean",
+      "description": "Tecovas and Boot Barn still start formal western here: a hat, a pressed shirt, a dark even-wash jean, and a clean boot. One bold buckle is enough. SAMPLE content \u2014 a trend-inspired placeholder for layout, not a real store endorsement or price quote.",
+      "pieces": [
+        {
+          "item": "Felt or straw western hat",
+          "price_range": "Sample tier \u00b7 mid\u2013high"
+        },
+        {
+          "item": "Pressed western or chambray shirt",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Dark dress jean",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Leather belt, quiet-to-medium buckle",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Polished leather boot",
+          "price_range": "Sample tier \u00b7 mid\u2013high"
+        }
+      ],
+      "where_to_buy": "Sample suggestion only: a local western store or a well-stocked department store. Not a real store recommendation.",
+      "image": "images/aus-men-rod-01.jpg",
+      "silhouette": "hat-boot",
+      "tags": [
+        "sample",
+        "austin",
+        "men",
+        "rodeo",
+        "formal-western"
+      ],
+      "sample": true,
+      "credit": {
+        "photographer": "Hector Reyes",
+        "url": "https://unsplash.com/photos/man-in-blue-dress-shirt-and-blue-denim-jeans-wearing-brown-cowboy-hat-standing-on-green-rbnQsPmKMdI?utm_source=image&utm_medium=referral",
+        "source": "Unsplash"
+      }
+    },
+    {
+      "id": "aus-wom-biz-01",
+      "week": "2026-12-01",
+      "city": "austin",
+      "category": "business",
+      "audience": "women",
+      "title": "Polished blazer and trouser",
+      "description": "J.Crew, Banana Republic, and COS are still selling this as the work uniform: a soft blazer, a clean trouser, and a simple shoe. Jewelry stays small. SAMPLE content \u2014 a trend-inspired placeholder for layout, not a real store endorsement or price quote.",
+      "pieces": [
+        {
+          "item": "Lightweight blazer",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Straight or wide trouser",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Simple knit or blouse",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Low block-heel or loafer",
+          "price_range": "Sample tier \u00b7 mid"
+        }
+      ],
+      "where_to_buy": "Sample suggestion only: a local shop or a department-store floor. Not a real store recommendation.",
+      "image": "images/aus-wom-biz-01.jpg",
+      "silhouette": "dress-jacket",
+      "tags": [
+        "sample",
+        "austin",
+        "women",
+        "business"
+      ],
+      "sample": true,
+      "credit": {
+        "photographer": "Kier in Sight Archives",
+        "url": "https://unsplash.com/photos/person-in-gray-blazer-and-white-dress-pants--9I4DmKPNVY?utm_source=image&utm_medium=referral",
+        "source": "Unsplash"
+      }
+    },
+    {
+      "id": "aus-wom-biz-02",
+      "week": "2026-12-01",
+      "city": "austin",
+      "category": "business",
+      "audience": "women",
+      "title": "Soft knit set for the office",
+      "description": "Tonal knit pieces that look finished in a meeting and still work after hours. Fine-gauge matching sets showed up across minimal winter edits at Zara and H&M. SAMPLE content \u2014 a trend-inspired placeholder for layout, not a real store endorsement or price quote.",
+      "pieces": [
+        {
+          "item": "Fine-gauge knit top",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Matching or tonal trouser or skirt",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Slim belt",
+          "price_range": "Sample tier \u00b7 low"
+        },
+        {
+          "item": "Low heel or loafer",
+          "price_range": "Sample tier \u00b7 mid"
+        }
+      ],
+      "where_to_buy": "Sample suggestion only: a local shop or a department-store floor. Not a real store recommendation.",
+      "image": "images/aus-wom-biz-02.jpg",
+      "silhouette": "sweater",
+      "tags": [
+        "sample",
+        "austin",
+        "women",
+        "business"
+      ],
+      "sample": true,
+      "credit": {
+        "photographer": "Ihor Rapita",
+        "url": "https://unsplash.com/photos/a-woman-wearing-a-white-sweater-and-pants-eOzSMlDX4ow?utm_source=image&utm_medium=referral",
+        "source": "Unsplash"
+      }
+    },
+    {
+      "id": "aus-wom-wes-01",
+      "week": "2026-12-01",
+      "city": "austin",
+      "category": "western",
+      "audience": "women",
+      "title": "Soft western dress and vest",
+      "description": "A cream or midi dress with a western vest or belt \u2014 the NFR-week formula Tecovas keeps styling: western, but not costume. Easy for a daytime event or a porch dinner. SAMPLE content \u2014 a trend-inspired placeholder for layout, not a real store endorsement or price quote.",
+      "pieces": [
+        {
+          "item": "Simple midi or cream dress",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Suede or leather vest, or a western belt",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Short leather boot",
+          "price_range": "Sample tier \u00b7 mid"
+        }
+      ],
+      "where_to_buy": "Sample suggestion only: a local western store or a well-stocked department store. Not a real store recommendation.",
+      "image": "images/aus-wom-wes-01.jpg",
+      "silhouette": "western-dress",
+      "tags": [
+        "sample",
+        "austin",
+        "women",
+        "western"
+      ],
+      "sample": true,
+      "credit": {
+        "photographer": "Nikita Laktyushin",
+        "url": "https://unsplash.com/photos/woman-in-cream-dress-by-hay-bale-EqW1jnH1H_g?utm_source=image&utm_medium=referral",
+        "source": "Unsplash"
+      }
+    },
+    {
+      "id": "aus-wom-wes-02",
+      "week": "2026-12-01",
+      "city": "austin",
+      "category": "western",
+      "audience": "women",
+      "title": "Weekend western jacket",
+      "description": "Denim, a short boot, and one western detail. The 'not a costume' weekend look Boot Barn and Tecovas both keep in rotation. SAMPLE content \u2014 a trend-inspired placeholder for layout, not a real store endorsement or price quote.",
+      "pieces": [
+        {
+          "item": "Denim or canvas jacket",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Simple tee or blouse",
+          "price_range": "Sample tier \u00b7 low\u2013mid"
+        },
+        {
+          "item": "Boot-cut or straight jean",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Short leather boot",
+          "price_range": "Sample tier \u00b7 mid"
+        }
+      ],
+      "where_to_buy": "Sample suggestion only: a local western store or a well-stocked department store. Not a real store recommendation.",
+      "image": "images/aus-wom-wes-02.jpg",
+      "silhouette": "chore",
+      "tags": [
+        "sample",
+        "austin",
+        "women",
+        "western"
+      ],
+      "sample": true,
+      "credit": {
+        "photographer": "Megan Ruth",
+        "url": "https://unsplash.com/photos/a-woman-leaning-against-a-pole-in-a-parking-lot-SjZP1bZ6_2U?utm_source=image&utm_medium=referral",
+        "source": "Unsplash"
+      }
+    },
+    {
+      "id": "aus-wom-dt-01",
+      "week": "2026-12-01",
+      "city": "austin",
+      "category": "downtown",
+      "audience": "women",
+      "title": "Downtown coat and boot",
+      "description": "A long coat in camel, trench, or chocolate \u2014 the winter coat story at Zara, H&M, and COS \u2014 over a simple dress or trouser, with a short boot and a structured bag. SAMPLE content \u2014 a trend-inspired placeholder for layout, not a real store endorsement or price quote.",
+      "pieces": [
+        {
+          "item": "Long wool, trench, or camel coat",
+          "price_range": "Sample tier \u00b7 mid\u2013high"
+        },
+        {
+          "item": "Simple dress or trouser and top",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Short leather boot",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Structured bag",
+          "price_range": "Sample tier \u00b7 mid"
+        }
+      ],
+      "where_to_buy": "Sample suggestion only: a local shop or a department-store floor. Not a real store recommendation.",
+      "image": "images/aus-wom-dt-01.jpg",
+      "silhouette": "midi-boot",
+      "tags": [
+        "sample",
+        "austin",
+        "women",
+        "downtown"
+      ],
+      "sample": true,
+      "credit": {
+        "photographer": "Kateryna Hliznitsova",
+        "url": "https://unsplash.com/photos/a-woman-in-a-trench-coat-standing-on-a-street-YhNqKd73NxQ?utm_source=image&utm_medium=referral",
+        "source": "Unsplash"
+      }
+    },
+    {
+      "id": "aus-wom-cas-01",
+      "week": "2026-12-01",
+      "city": "austin",
+      "category": "casual",
+      "audience": "women",
+      "title": "Color knit and easy trouser",
+      "description": "Madewell and J.Crew both led winter with strong knitwear and a wider pant. A saturated sweater and a relaxed trouser is an easy weekend uniform. SAMPLE content \u2014 a trend-inspired placeholder for layout, not a real store endorsement or price quote.",
+      "pieces": [
+        {
+          "item": "Crew or cardigan sweater, in a clear color",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Wide or relaxed trouser",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Low sneaker or loafer",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Tote or small bag, optional",
+          "price_range": "Sample tier \u00b7 low\u2013mid"
+        }
+      ],
+      "where_to_buy": "Sample suggestion only: a local shop or a department-store floor. Not a real store recommendation.",
+      "image": "images/aus-wom-cas-01.jpg",
+      "silhouette": "sweater",
+      "tags": [
+        "sample",
+        "austin",
+        "women",
+        "casual"
+      ],
+      "sample": true,
+      "credit": {
+        "photographer": "Fellipe Ditadi",
+        "url": "https://unsplash.com/photos/a-woman-wearing-a-red-sweater-and-wide-legged-pants-B0J0jarWweE?utm_source=image&utm_medium=referral",
+        "source": "Unsplash"
+      }
+    },
+    {
+      "id": "aus-wom-cas-02",
+      "week": "2026-12-01",
+      "city": "austin",
+      "category": "casual",
+      "audience": "women",
+      "title": "Saturday market layers",
+      "description": "A light jacket or overshirt, a good jean, and a clean sneaker. Comfortable pieces that still look put together for a market or a casual lunch. SAMPLE content \u2014 a trend-inspired placeholder for layout, not a real store endorsement or price quote.",
+      "pieces": [
+        {
+          "item": "Overshirt or light shacket",
+          "price_range": "Sample tier \u00b7 low\u2013mid"
+        },
+        {
+          "item": "Plain tee or tank",
+          "price_range": "Sample tier \u00b7 low"
+        },
+        {
+          "item": "Well-fitting jean or trouser",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Clean sneaker or casual boot",
+          "price_range": "Sample tier \u00b7 mid"
+        }
+      ],
+      "where_to_buy": "Sample suggestion only: a local shop or a department-store floor. Not a real store recommendation.",
+      "image": "images/aus-wom-cas-02.jpg",
+      "silhouette": "tee",
+      "tags": [
+        "sample",
+        "austin",
+        "women",
+        "casual"
+      ],
+      "sample": true,
+      "credit": {
+        "photographer": "Marcel Strau\u00df",
+        "url": "https://unsplash.com/photos/woman-in-black-jacket-and-blue-denim-jeans-sitting-on-brown-wooden-bench-N5o910SOau0?utm_source=image&utm_medium=referral",
+        "source": "Unsplash"
+      }
+    },
+    {
+      "id": "aus-wom-out-01",
+      "week": "2026-12-01",
+      "city": "austin",
+      "category": "outdoor",
+      "audience": "women",
+      "title": "Greenbelt morning walk",
+      "description": "Light outdoor layers you can also wear in town \u2014 Uniqlo's 'city trek' idea. A weather jacket, a backpack, and a trail sneaker are enough. SAMPLE content \u2014 a trend-inspired placeholder for layout, not a real store endorsement or price quote.",
+      "pieces": [
+        {
+          "item": "Light weather jacket",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Breathable tee or sun shirt",
+          "price_range": "Sample tier \u00b7 low\u2013mid"
+        },
+        {
+          "item": "Stretch short or hiking pant",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Trail sneaker",
+          "price_range": "Sample tier \u00b7 mid"
+        }
+      ],
+      "where_to_buy": "Sample suggestion only: an outdoor or sporting-goods shop. Not a real store recommendation.",
+      "image": "images/aus-wom-out-01.jpg",
+      "silhouette": "vest",
+      "tags": [
+        "sample",
+        "austin",
+        "women",
+        "outdoor"
+      ],
+      "sample": true,
+      "credit": {
+        "photographer": "Hatice Baran",
+        "url": "https://unsplash.com/photos/a-woman-with-a-backpack-is-standing-in-the-woods-cYcXSBOOnI4?utm_source=image&utm_medium=referral",
+        "source": "Unsplash"
+      }
+    },
+    {
+      "id": "aus-wom-str-01",
+      "week": "2026-12-01",
+      "city": "austin",
+      "category": "streetwear",
+      "audience": "women",
+      "title": "Oversized shirt and clean sneaker",
+      "description": "An oversized shirt over cropped or cuffed pants, with a sneaker that shows. Current street-casual ads keep the logos quiet and the proportion loose. SAMPLE content \u2014 a trend-inspired placeholder for layout, not a real store endorsement or price quote.",
+      "pieces": [
+        {
+          "item": "Oversized shirt, plain or a small check",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Cropped pant or short",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Clean white or simple sneaker",
+          "price_range": "Sample tier \u00b7 mid"
+        }
+      ],
+      "where_to_buy": "Sample suggestion only: a local shop or a department-store floor. Not a real store recommendation.",
+      "image": "images/aus-wom-str-01.jpg",
+      "silhouette": "oversized",
+      "tags": [
+        "sample",
+        "austin",
+        "women",
+        "streetwear"
+      ],
+      "sample": true,
+      "credit": {
+        "photographer": "Sanju Pandita",
+        "url": "https://unsplash.com/photos/a-woman-in-a-white-shirt-and-black-shorts-ubYOusnKFcA?utm_source=image&utm_medium=referral",
+        "source": "Unsplash"
+      }
+    },
+    {
+      "id": "aus-wom-eve-01",
+      "week": "2026-12-01",
+      "city": "austin",
+      "category": "evening-out",
+      "audience": "women",
+      "title": "One good black dress",
+      "description": "A midi or cocktail dress, kept simple. Holiday floors at J.Crew and Abercrombie are full of satin and dark dresses; jewelry and a wrap can stay quiet. SAMPLE content \u2014 a trend-inspired placeholder for layout, not a real store endorsement or price quote.",
+      "pieces": [
+        {
+          "item": "Black midi or cocktail dress",
+          "price_range": "Sample tier \u00b7 mid\u2013high"
+        },
+        {
+          "item": "Simple earring or necklace",
+          "price_range": "Sample tier \u00b7 low\u2013mid"
+        },
+        {
+          "item": "Closed heel or dressy shoe",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Light wrap or jacket, optional",
+          "price_range": "Sample tier \u00b7 mid"
+        }
+      ],
+      "where_to_buy": "Sample suggestion only: a local shop or a department-store floor. Not a real store recommendation.",
+      "image": "images/aus-wom-eve-01.jpg",
+      "silhouette": "cocktail",
+      "tags": [
+        "sample",
+        "austin",
+        "women",
+        "evening"
+      ],
+      "sample": true,
+      "credit": {
+        "photographer": "Vicky Cheng",
+        "url": "https://unsplash.com/photos/selective-focus-photo-of-smiling-woman-wearing-black-dress-standing-on-concrete-pavement-4mLKBKMPoHo?utm_source=image&utm_medium=referral",
+        "source": "Unsplash"
+      }
+    },
+    {
+      "id": "aus-wom-rod-01",
+      "week": "2026-12-01",
+      "city": "austin",
+      "category": "texas-rodeo",
+      "audience": "women",
+      "title": "Hat, western top, dressy skirt",
+      "description": "Formal western for a rodeo night: a hat, a simple top, a dressy skirt, and a dress boot. One or two western pieces, not a full costume \u2014 the same note Tecovas gives for NFR week. SAMPLE content \u2014 a trend-inspired placeholder for layout, not a real store endorsement or price quote.",
+      "pieces": [
+        {
+          "item": "Felt or suede western hat, optional but classic",
+          "price_range": "Sample tier \u00b7 mid\u2013high"
+        },
+        {
+          "item": "Simple western top or blouse",
+          "price_range": "Sample tier \u00b7 mid"
+        },
+        {
+          "item": "Dressy skirt or midi dress",
+          "price_range": "Sample tier \u00b7 mid\u2013high"
+        },
+        {
+          "item": "Dress boot or western heel",
+          "price_range": "Sample tier \u00b7 mid\u2013high"
+        }
+      ],
+      "where_to_buy": "Sample suggestion only: a local western store or a well-stocked department store. Not a real store recommendation.",
+      "image": "images/aus-wom-rod-01.jpg",
+      "silhouette": "western-dress",
+      "tags": [
+        "sample",
+        "austin",
+        "women",
+        "rodeo",
+        "formal-western"
+      ],
+      "sample": true,
+      "credit": {
+        "photographer": "Tarik Caramanico",
+        "url": "https://unsplash.com/photos/woman-in-cowboy-hat-in-alleyway-a1y7GY1RrCE?utm_source=image&utm_medium=referral",
+        "source": "Unsplash"
+      }
+    }
+  ]
+}
