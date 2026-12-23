@@ -1,0 +1,17 @@
+{
+  "appId": "com.290frontier.image",
+  "appName": "Image",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https",
+    "iosScheme": "https"
+  },
+  "ios": {
+    "contentInset": "automatic",
+    "backgroundColor": "#070707"
+  },
+  "android": {
+    "backgroundColor": "#070707"
+  }
+}

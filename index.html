@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Image — Image Is Everything</title>
+  <meta name="description" content="Image is an editorial 21+ style, grooming, and personal presentation guide for Houston, Austin, Dallas, and San Antonio.">
+  <meta name="theme-color" content="#070707">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Image">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <a class="nav-mark" href="#/austin/all/all">Image</a>
+    <p class="nav-week" id="nav-week">This week</p>
+    <div class="nav-cities" role="tablist" aria-labelledby="city-label" id="city-tabs"></div>
+    <div class="nav-actions">
+      <button type="button" class="nav-pill" id="nav-unlock-btn">Unlock</button>
+      <button type="button" class="nav-pill nav-pill-accent" id="nav-install-btn" hidden>Install</button>
+    </div>
+  </nav>
+
+  <div class="install-banner" id="install-banner" hidden role="region" aria-label="Install app">
+    <div class="install-banner-inner">
+      <div class="install-banner-copy">
+        <p class="install-banner-kicker">Installable App · No App Store Needed</p>
+        <p class="install-banner-text" id="install-banner-text">Add <strong>Image</strong> to your home screen for full-screen, offline access.</p>
+      </div>
+      <div class="install-banner-actions">
+        <button type="button" class="install-cta" id="install-cta">Install App</button>
+        <button type="button" class="install-dismiss" id="install-dismiss" aria-label="Dismiss install banner">Later</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="hero-mesh" aria-hidden="true"></div>
+    <div class="hero-grain" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="hero-kicker">An editorial style &amp; image guide · 21 and up</p>
+      <h1 class="hero-statement">
+        <span class="hero-line">Image is</span>
+        <span class="hero-line italic">everything</span>
+      </h1>
+      <div class="hero-bar">
+        <p class="hero-city" id="hero-city">Austin</p>
+        <p class="hero-week" id="week-label">This week · December 1–7, 2026</p>
+      </div>
+    </div>
+  </header>
+
+  <p class="sample-note" role="note">Installable PWA Preview. Current looks are <strong>sample placeholders</strong> while final branding, photography, and 21+ legal copy are finalized.</p>
+
+  <div class="filter-dock" id="filter-dock">
+    <div class="filter-inner">
+      <div class="filter-tools">
+        <label class="search-wrap" for="search-input">
+          <span class="sr-only">Search looks, items, or tags</span>
+          <input type="search" id="search-input" class="search-input" placeholder="Search looks, pieces, or tags..." autocomplete="off">
+        </label>
+        <button type="button" class="saved-toggle" id="saved-toggle" aria-pressed="false">
+          Saved (<span id="saved-count">0</span>)
+        </button>
+      </div>
+      <div class="audience-row">
+        <p class="label" id="aud-label">Audience</p>
+        <div class="audiences scroller" role="tablist" aria-labelledby="aud-label" id="aud-tabs"></div>
+      </div>
+      <div class="cat-row">
+        <p class="label" id="cat-label">Looks</p>
+        <div class="cats scroller" role="tablist" aria-labelledby="cat-label" id="cat-tabs"></div>
+      </div>
+      <p class="count" id="count"></p>
+    </div>
+  </div>
+
+  <main>
+    <section class="looks" aria-labelledby="week-label">
+      <div class="grid" id="grid"></div>
+      <div class="empty" id="empty" hidden></div>
+    </section>
+
+    <section class="plus" id="pricing" aria-labelledby="plus-title">
+      <p class="plus-watermark" aria-hidden="true">Unlock</p>
+      <div class="plus-inner">
+        <p class="plus-kicker">Preview Mode · Direct Web Access · No App Store Tax</p>
+        <h2 id="plus-title">Unlock &amp; Updates</h2>
+        <p class="plus-copy">Own the core installable app for one flat price, then optionally add minimal monthly or quarterly trend updates for fresh seasonal looks, photography refreshes, and new features. <strong>Checkout is in preview mode</strong> — no payment is collected until launch.</p>
+
+        <div class="tier-grid">
+          <article class="tier-card">
+            <p class="tier-badge">Core App · Required Once</p>
+            <h3>One-Time Unlock</h3>
+            <p class="tier-price"><span>$14.99</span> once</p>
+            <p class="tier-desc">Download and install the full PWA on iOS &amp; Android with permanent access to the foundational 4-city style library and offline saved looks.</p>
+            <ul class="tier-list">
+              <li>Home-screen install + offline caching</li>
+              <li>Foundational style guide (all 4 Texas cities)</li>
+              <li>Unlimited saved looks &amp; instant filtering</li>
+              <li>Keep forever — no recurring fee required</li>
+            </ul>
+            <button type="button" class="tier-btn" data-checkout="one-time">Preview Mode — Checkout Coming Soon</button>
+          </article>
+
+          <article class="tier-card">
+            <p class="tier-badge">Optional Add-On</p>
+            <h3>Monthly Updates</h3>
+            <p class="tier-price"><span>$3.99</span> / mo</p>
+            <p class="tier-desc">Stay current with ongoing fashion trend drops, refreshed editorial photography, and new features as they ship. Cancel anytime.</p>
+            <ul class="tier-list">
+              <li>Fresh monthly &amp; seasonal look drops</li>
+              <li>Updated photography &amp; city curation</li>
+              <li>Early access to Phase 2 lifestyle drops</li>
+              <li>Cancel anytime — keep your core app</li>
+            </ul>
+            <button type="button" class="tier-btn" data-checkout="monthly">Preview Mode — Checkout Coming Soon</button>
+          </article>
+
+          <article class="tier-card tier-card-featured">
+            <p class="tier-badge tier-badge-accent">Optional · Best Value · Save 17%</p>
+            <h3>Quarterly Updates</h3>
+            <p class="tier-price"><span>$9.99</span> / qtr</p>
+            <p class="tier-desc">Aligned with all four fashion seasons ($3.33/mo effective). Full trend updates, photo refreshes, and new features every quarter.</p>
+            <ul class="tier-list">
+              <li>Everything in Monthly Updates</li>
+              <li>Synced to Spring, Summer, Fall &amp; Winter drops</li>
+              <li>Save 17% vs. monthly billing</li>
+              <li>Cancel anytime — keep your core app</li>
+            </ul>
+            <button type="button" class="tier-btn tier-btn-accent" data-checkout="quarterly">Preview Mode — Checkout Coming Soon</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="roadmap" aria-labelledby="roadmap-title">
+      <div class="roadmap-head">
+        <h2 id="roadmap-title">Coming soon</h2>
+        <p class="roadmap-lead">Phase 2 is on the roadmap for update subscribers. It is not built in this preview.</p>
+      </div>
+      <div class="roadmap-grid">
+        <article class="roadmap-card">
+          <p class="roadmap-kicker">01 — Phase 2</p>
+          <h3>Dining</h3>
+          <p>Where to eat in each city — the rooms and spots that match the week's looks.</p>
+        </article>
+        <article class="roadmap-card">
+          <p class="roadmap-kicker">02 — Phase 2</p>
+          <h3>Places to meet people</h3>
+          <p>Social meeting places that feel current, not a generic nightlife list.</p>
+        </article>
+        <article class="roadmap-card">
+          <p class="roadmap-kicker">03 — Phase 2</p>
+          <h3>City events calendar</h3>
+          <p>What's on this week in Houston, Austin, Dallas, and San Antonio.</p>
+        </article>
+        <article class="roadmap-card">
+          <p class="roadmap-kicker">04 — Phase 2</p>
+          <h3>Lifestyle (21+)</h3>
+          <p>A GQ-style section, in our own voice, for men and women: watches, shoes, cars, whiskey, and cigars — strictly 21+ age-gated.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p class="foot-brand">Image</p>
+    <p class="foot-tag">Image is everything</p>
+    <p class="foot-note">A 290 Frontier Company project. Installable PWA preview covering curated style looks for adults 21 and up across Houston, Austin, Dallas, and San Antonio.</p>
+    <div class="foot-actions">
+      <button type="button" class="foot-link" id="foot-install-btn">Install App</button>
+      <button type="button" class="foot-link" id="foot-gate-btn">Review 21+ Notice</button>
+    </div>
+  </footer>
+
+  <!-- Look Detail Drawer -->
+  <div class="overlay" id="overlay" hidden>
+    <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" tabindex="-1">
+      <button class="drawer-close" type="button" id="drawer-close" aria-label="Close look">Close</button>
+      <div id="drawer-body"></div>
+    </aside>
+  </div>
+
+  <!-- Unlock & Membership Drawer -->
+  <div class="overlay" id="membership-overlay" hidden>
+    <aside class="drawer" id="membership-drawer" role="dialog" aria-modal="true" aria-labelledby="membership-title" tabindex="-1">
+      <button class="drawer-close" type="button" id="membership-close" aria-label="Close membership">Close</button>
+      <div class="drawer-content">
+        <p class="meta">Preview Mode · No Live Charges</p>
+        <h2 id="membership-title">Unlock &amp; Updates</h2>
+        <p class="desc">Install the core app once for <strong>$14.99</strong>, then optionally subscribe to seasonal fashion trends and photo refreshes for <strong>$3.99/mo</strong> or <strong>$9.99/quarter</strong>.</p>
+        <div class="drawer-tiers">
+          <div class="drawer-tier">
+            <div>
+              <p class="drawer-tier-name">One-Time App Unlock</p>
+              <p class="drawer-tier-sub">Core installable PWA + foundational library</p>
+            </div>
+            <p class="drawer-tier-price">$14.99</p>
+          </div>
+          <div class="drawer-tier">
+            <div>
+              <p class="drawer-tier-name">Monthly Trend Updates (Optional)</p>
+              <p class="drawer-tier-sub">New looks, photo refreshes &amp; features</p>
+            </div>
+            <p class="drawer-tier-price">$3.99/mo</p>
+          </div>
+          <div class="drawer-tier drawer-tier-featured">
+            <div>
+              <p class="drawer-tier-name">Quarterly Trend Updates (Best Value)</p>
+              <p class="drawer-tier-sub">4 seasonal refreshes · $3.33/mo effective</p>
+            </div>
+            <p class="drawer-tier-price">$9.99/qtr</p>
+          </div>
+        </div>
+        <p class="buy" id="membership-status">Checkout hooks (Payhip / Stripe) are staged in preview mode and will be enabled once final pricing and branding are approved.</p>
+        <button type="button" class="tier-btn tier-btn-accent" data-checkout="quarterly" style="width:100%;">Preview Mode — Checkout Coming Soon</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- 21+ Age Gate Modal (Placeholder copy pending final legal/branding approval) -->
+  <div class="gate-backdrop" id="age-gate" hidden role="dialog" aria-modal="true" aria-labelledby="gate-title">
+    <div class="gate-card">
+      <p class="gate-brand">Image</p>
+      <p class="gate-kicker">Adults 21+ Only</p>
+      <h2 id="gate-title">Confirm you are 21 or older</h2>
+      <p class="gate-copy">Image is an editorial style, grooming, and adult lifestyle guide designed for men and women ages 21 and up. Please confirm your age to continue.</p>
+      <p class="gate-placeholder-note">Placeholder 21+ gate copy — pending final branding &amp; legal review.</p>
+      <div class="gate-actions">
+        <button type="button" class="gate-btn gate-btn-primary" id="gate-confirm">I am 21 or older — Enter</button>
+        <button type="button" class="gate-btn" id="gate-exit">Exit</button>
+      </div>
+      <p class="gate-denied" id="gate-denied" hidden>Access to Image is restricted to adults 21 and older. You may close this tab.</p>
+    </div>
+  </div>
+
+  <!-- Toast feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <span id="city-label" hidden>City</span>
+  <script src="app.js"></script>
+</body>
+</html>
